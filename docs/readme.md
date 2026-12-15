@@ -51,6 +51,9 @@ Some of the less self-explanatory settings are described below.
 
 <dt>Hide vetoed charts
 <dd>When players take a veto action on a chart, hide from view it completely, rather than simply marking it as vetoed.
+
+<dt>Vegas slot-machine draw
+<dd>Displays each draw in a slot-machine cabinet. Random eligible charts spin through each reel for at least two seconds before the reels stop in sequence. The cabinet width is based on the number of cards, and can be scrolled horizontally on smaller screens. Card actions and draw settings work the same as in the standard view.
 </dl>
 
 ### Weighted Distributions

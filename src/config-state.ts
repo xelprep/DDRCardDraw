@@ -26,6 +26,7 @@ export interface ConfigState {
   sortByLevel: boolean;
   useGranularLevels: boolean;
   showMaxScore: boolean;
+  slotMachineMode: boolean;
   update: StoreApi<ConfigState>["setState"];
 }
 
@@ -63,6 +64,7 @@ export const useConfigState = createWithEqualityFn<ConfigState>(
     defaultPlayersPerDraw: 2,
     useGranularLevels: false,
     showMaxScore: false,
+    slotMachineMode: false,
     update: set,
   }),
   Object.is,

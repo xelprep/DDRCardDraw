@@ -263,6 +263,7 @@ function GeneralSettings() {
     sortByLevel,
     useGranularLevels,
     showMaxScore,
+    slotMachineMode,
     playerPicks,
   } = configState;
   const availableDifficulties = useMemo(() => {
@@ -457,6 +458,15 @@ function GeneralSettings() {
             updateState({ showMaxScore });
           }}
           label={t("controls.showMaxScore")}
+        />
+        <Checkbox
+          id="slotMachineMode"
+          checked={slotMachineMode}
+          onChange={(e) => {
+            const slotMachineMode = !!e.currentTarget.checked;
+            updateState({ slotMachineMode });
+          }}
+          label={t("controls.slotMachineMode")}
         />
         <Checkbox
           id="useGranularLevels"
