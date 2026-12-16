@@ -20,13 +20,17 @@ body:global(.bp6-dark) {
 }
 
 .casinoViewport {
+  display: flex;
+  justify-content: center;
+  width: 100%;
   max-width: 100%;
-  overflow-x: auto;
+  overflow-x: hidden;
   padding: 8px 0 16px;
 }
 
 .casinoCabinet {
   box-sizing: border-box;
+  max-width: 100%;
   padding: 14px;
   border: 4px solid #e6b84a;
   border-radius: 18px;
@@ -44,7 +48,7 @@ body:global(.bp6-dark) {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  gap: 4px;
   width: 100%;
   min-height: 54px;
   margin-bottom: 12px;
@@ -62,19 +66,21 @@ body:global(.bp6-dark) {
 
 .casinoMarquee strong {
   color: #fff4c4;
-  font-size: clamp(13px, calc(var(--card-count) * 3px + 10px), 32px);
+  font-size: 16px;
   letter-spacing: 0.08em;
   white-space: nowrap;
 }
 
 .casinoMarquee span {
   color: #ffd26b;
-  font-size: clamp(7px, calc(var(--card-count) * 0.6px + 6.4px), 10px);
+  font-size: 7px;
   letter-spacing: 0.02em;
   white-space: nowrap;
 }
 
 .casinoWindow {
+  box-sizing: border-box;
+  width: 100%;
   padding: 8px;
   border: 3px solid #c69336;
   border-radius: 8px;
@@ -86,18 +92,20 @@ body:global(.bp6-dark) {
 
 .casinoChartList {
   display: flex;
-  width: max-content;
-  flex-wrap: nowrap;
+  box-sizing: border-box;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 6px;
 }
 
 .reel {
   box-sizing: border-box;
   flex: 0 0 202px;
-  height: 248px;
+  height: 202px;
   padding: 5px;
   overflow: hidden;
-  border-right: 1px solid #c9a457;
-  border-left: 1px solid #c9a457;
+  border: 1px solid #c9a457;
   background: linear-gradient(90deg, #fff5da, #fff 12%, #f8edcf 88%, #dfc790);
   box-shadow: inset 0 0 8px #4f3924;
 }
@@ -116,7 +124,7 @@ body:global(.bp6-dark) {
 
 .reelCell {
   width: 100%;
-  height: 238px;
+  height: 190px;
   overflow: hidden;
 }
 

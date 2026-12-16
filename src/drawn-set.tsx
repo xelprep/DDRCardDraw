@@ -15,7 +15,7 @@ import { useDrawState } from "./draw-state";
 
 const HUE_STEP = (255 / 8) * 3;
 const SPIN_STEPS = 10;
-const REEL_HEIGHT = 238;
+const REEL_HEIGHT = 190;
 let hue = Math.floor(Math.random() * 255);
 
 function getRandomGradiant() {
@@ -64,8 +64,7 @@ function ChartList({
         aria-label={t("controls.slotMachineMode")}
         style={
           {
-            width: `${charts.length * 202 + 58}px`,
-            "--card-count": charts.length,
+            width: `min(100%, ${charts.length * 202 + 58}px)`,
           } as CSSProperties
         }
       >
